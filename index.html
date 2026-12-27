@@ -1,13 +1,16 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Page metadata and linked JavaScript/CSS files -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Engineering Portfolio</title>
     <script src="js/script.js"></script>
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
+    <!-- Portfolio title and short introduction -->
     <header>
         <h1>Engineering Portfolio</h1>
         <p>
@@ -16,16 +19,53 @@
         </p>
     </header>
 
-    <div class="project-buttons">
-    <button onclick="window.location.href='projects/TI-GPT.html'">
-        TI-GPT project
-    </button>
+    <!-- Project links: each button opens a separate project page -->
+    <header>
+        <h2>Projects</h2>
+    </header>
+    <div class="projects-buttons">
+        <button onclick="window.location.href='projects/etsy.html'">
+            Etsy Store
+        </button>
 
-    <button onclick="window.location.href='projects/etsy.html'">
-        Etsy project
-    </button>
-        </div>
+        <button onclick="window.location.href='projects/TI-GPT.html'">
+            TI-GPT Project
+        </button>
 
+        <button onclick="window.location.href='projects/remoteCars.html'">
+            Custom Remote Control Cars
+        </button>
+    </div>
+
+    <!-- Skills links: open pages describing specific skills -->
+    <header>
+        <h2>Skills</h2>
+    </header>
+    <div class="skills-buttons">
+        <button onclick="window.location.href='skills/fusion360.html'">
+            Autodesk Fusion 360
+        </button>
+
+        <button onclick="window.location.href='skills/programming.html'">
+            Programming Experience
+        </button>
+    </div>
+
+    <!-- Education links: open education and fellowship pages -->
+    <header>
+        <h2>Education</h2>
+    </header>
+    <div class="education-buttons">
+        <button onclick="window.location.href='education/education.html'">
+            Education
+        </button>
+
+        <button onclick="window.location.href='education/aerospaceFellowship.html'">
+            Aerospace Fellowship
+        </button>
+    </div>
+
+    <!-- About section with a brief background summary -->
     <main>
         <section aria-labelledby="about-heading">
             <h2 id="about-heading">About Me</h2>
@@ -35,6 +75,6 @@
                 Raspberry Pi, PCB design, 3D printing, and robotics.
             </p>
         </section>
-
+    </main>
 </body>
 </html>
