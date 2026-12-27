@@ -37,10 +37,11 @@ a {
 
 }
 
-button {
+.button {
     display: inline-block;
-    padding: 4px 8px;
-    background-color: #00102c;
-    color: #e5e7eb;
+    padding: 10px 16px;
+    background: #965225;
+    color: white;
+    text-decoration: none;
     border-radius: 6px;
 }
